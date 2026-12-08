@@ -1,7 +1,7 @@
 # Ex.No:4 Develop a simple application to display the avaliable sensor in android mobile devices using Sensor Manager in android studio.
 
-## NAME : AADHITHYAA L
-## REGISTER NUMBER : 212224220003
+## NAME : Harish E
+## REGISTER NUMBER : 212223220031
 
 
 ## AIM:
